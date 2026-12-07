@@ -33,7 +33,7 @@
     <div class="links">
       @for (link of product.links; track link.url) {
         <a class="link" [href]="link.url" target="_blank" rel="noopener">
-          <span class="tool">{{ link.tool }}</span>
+          <span class="tool" [attr.data-tool]="link.tool">{{ link.tool }}</span>
           <span class="label">{{ link.label }} →</span>
           <small>{{ link.description }}</small>
         </a>

@@ -1,6 +1,6 @@
 /** A live dashboard or another monitoring tool of a product, open to everyone. */
 export interface MonitoringLink {
-  /** Tool that serves the page, shown as a badge (e.g. Grafana) */
+  /** Tool that serves the page, shown as a badge (e.g. Grafana, Telegram) */
   tool: string;
   label: string;
   description: string;
@@ -37,6 +37,12 @@ export const MONITORED_PRODUCTS: MonitoredProduct[] = [
         label: 'Live metrics dashboard',
         description: 'Public and read-only: no login needed.',
         url: 'https://mightycab57.grafana.net/public-dashboards/5832dadbf77d449999577bcacc10faa3',
+      },
+      {
+        tool: 'Telegram',
+        label: 'Join the alerts channel',
+        description: 'A message as soon as the service is down, returns errors or loses the database, and when it recovers.',
+        url: 'https://t.me/NextNStreamAlerts',
       },
     ],
   },

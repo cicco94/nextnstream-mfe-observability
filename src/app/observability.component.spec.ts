@@ -40,4 +40,15 @@ describe('ObservabilityComponent', () => {
     expect(link.getAttribute('rel')).toBe('noopener');
     expect(link.querySelector('.tool')?.textContent).toBe('Grafana');
   });
+
+  it('offers a quick link to join the Score Manager alerts channel on Telegram', async () => {
+    const el = await render();
+    const telegram = [...el.querySelectorAll('.product .link')].find(
+      (a) => a.querySelector('.tool')?.textContent === 'Telegram',
+    )!;
+
+    expect(telegram.getAttribute('href')).toBe('https://t.me/NextNStreamAlerts');
+    expect(telegram.getAttribute('target')).toBe('_blank');
+    expect(telegram.textContent).toContain('Join the alerts channel');
+  });
 });
