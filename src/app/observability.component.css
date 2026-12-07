@@ -48,7 +48,9 @@ li { margin: 2px 0; }
   text-decoration: none;
 }
 .link:hover { border-color: var(--nns-primary, #6d28d9); }
-.tool { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #f46800; /* Grafana orange */ }
+.tool { font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--nns-muted, #6b7280); }
+.tool[data-tool='Grafana'] { color: #f46800; /* Grafana orange */ }
+.tool[data-tool='Telegram'] { color: #229ed9; /* Telegram blue */ }
 .label { font-weight: 700; color: var(--nns-primary, #6d28d9); }
 .link small { color: var(--nns-muted, #6b7280); }
 
