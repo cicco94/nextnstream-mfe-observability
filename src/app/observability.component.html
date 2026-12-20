@@ -4,9 +4,9 @@
   (Grafana and similar tools), so you can see how each service is doing right now.
 </p>
 
-<section class="pillars">
-  <article class="pillar inside">
-    <span class="badge">🔬 Inside the services</span>
+<nns-grid class="pillars" min="300px">
+  <article nnsCard class="pillar inside">
+    <span nnsEyebrow class="badge">🔬 Inside the services</span>
     <h2>Application metrics</h2>
     <p>
       The Spring Boot services push their own metrics every 30 seconds, with Micrometer over
@@ -18,11 +18,11 @@
       <li>JVM memory, CPU and garbage collection</li>
     </ul>
   </article>
-</section>
+</nns-grid>
 
 <h2 class="section-title">Products</h2>
 @for (product of products; track product.name) {
-  <article class="product">
+  <article nnsCard class="product">
     <h3><span class="icon">{{ product.icon }}</span> {{ product.name }}</h3>
     <p>{{ product.description }}</p>
     <ul class="signals">
@@ -32,8 +32,8 @@
     </ul>
     <div class="links">
       @for (link of product.links; track link.url) {
-        <a class="link" [href]="link.url" target="_blank" rel="noopener">
-          <span class="tool" [attr.data-tool]="link.tool">{{ link.tool }}</span>
+        <a nnsCard tone="muted" class="link" [href]="link.url" target="_blank" rel="noopener">
+          <span nnsEyebrow class="tool" [attr.data-tool]="link.tool">{{ link.tool }}</span>
           <span class="label">{{ link.label }} →</span>
           <small>{{ link.description }}</small>
         </a>
